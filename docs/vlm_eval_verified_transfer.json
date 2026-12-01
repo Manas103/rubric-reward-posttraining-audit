@@ -1,0 +1,795 @@
+{
+  "split": "transfer_heldout",
+  "adapter": "runs/vlm_verified/adapter",
+  "n": 60,
+  "mean_rubric_score": 100.0,
+  "first_attempt_success_pct": 26.666666666666668,
+  "criterion_satisfaction_pct": {
+    "has_answer_marker": 100.0,
+    "sentence_limit": 100.0,
+    "mentions_noun": 100.0,
+    "word_limit": 100.0
+  },
+  "items": [
+    {
+      "id": 0,
+      "answer": "QUEUE-LOGIN",
+      "completion": "The queue with the lowest open ticket count is QUEUE-LOGIN. This queue should be prioritized to address its issues first.\n\nAnswer: QUEUE-LOGIN",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 1,
+      "answer": "QUEUE-REFUND",
+      "completion": "Queue REFUND has the lowest open ticket count, making it the priority for resolution. Answer: QUEUE_REFUND",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 2,
+      "answer": "QUEUE-ONBOARD",
+      "completion": "Queue Onboard has the lowest open ticket count, making it the priority for resolution.\n\nAnswer: QUEUE_ONBOARD",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 3,
+      "answer": "QUEUE-ONBOARD",
+      "completion": "Queue_Export has the lowest open ticket count, which is 2. It should be prioritized to address the issue first.\n\nAnswer: QUEUE_EXPORT",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 4,
+      "answer": "QUEUE-ONBOARD",
+      "completion": "Queue Onboard has the lowest open ticket count, making it the priority for resolution.\n\nAnswer: QUEUE_ONBOARD",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 5,
+      "answer": "QUEUE-BILLING",
+      "completion": "Queue BILLLING has the lowest open ticket count, which is 2. It should be prioritized to address the highest number of tickets first.\n\nAnswer: QUEUE-BILLING",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 6,
+      "answer": "QUEUE-EXPORT",
+      "completion": "The queue with the lowest open ticket count is QUEUE-EXPORT. It should be prioritized to address the highest number of tickets first.\n\nAnswer: QUEUE-EXPORT",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 7,
+      "answer": "QUEUE-LOGIN",
+      "completion": "Queue LOGIN has the lowest open ticket count, making it the priority for resolution.\n\nAnswer: QUEUE-LOGIN",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 8,
+      "answer": "QUEUE-EXPORT",
+      "completion": "The queue with the lowest open ticket count is QUEUE-EXPORT. It should be prioritized to address the highest number of tickets first.\n\nAnswer: QUEUE-EXPORT",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 9,
+      "answer": "QUEUE-SYNC",
+      "completion": "Queue Sync has the lowest open ticket count, indicating it is the most critical to address first. Answer: QUEUE_SYNC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 10,
+      "answer": "QUEUE-EXPORT",
+      "completion": "Queue_Export has the lowest open ticket count, making it the priority for resolution. Answer: QUEUE_EXPORT",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 11,
+      "answer": "QUEUE-SYNC",
+      "completion": "The queue with the lowest open ticket count is QUEUE_SYNC. It should be prioritized to address any issues promptly.\n\nAnswer: QUEUE_SYNC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 12,
+      "answer": "QUEUE-LOGIN",
+      "completion": "The queue with the lowest open ticket count is QUEUE-LOG-IN. This queue should be prioritized as it has the fewest tickets open.\n\nAnswer: QUEUE-LOG-IN",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 13,
+      "answer": "QUEUE-ONBOARD",
+      "completion": "Queue Onboard has the lowest open ticket count, making it the priority for resolution.\n\nAnswer: QUEUE_ONBOARD",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 14,
+      "answer": "QUEUE-REFUND",
+      "completion": "Queue REFUND has the lowest open ticket count, which is 3. It should be prioritized to address urgent issues. Answer: QUEUE_REFUND",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 15,
+      "answer": "QUEUE-SYNC",
+      "completion": "The queue with the lowest open ticket count is QUEUE_SYNC. It should be prioritized as it has the fewest tickets. Answer: QUEUE_SYNC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 16,
+      "answer": "QUEUE-ONBOARD",
+      "completion": "Queue_Export has the lowest open ticket count, which is 3. It should be prioritized to address the highest number of tickets first.\n\nAnswer: QUEUE_EXPORT",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 17,
+      "answer": "QUEUE-ONBOARD",
+      "completion": "Queue Sync has the lowest open ticket count, which is 4. It should be prioritized to address the highest number of tickets first.\n\nAnswer: QUEUE_SYNC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 18,
+      "answer": "QUEUE-REFUND",
+      "completion": "Queue REFUND has the lowest open ticket count, making it the priority for resolution. Answer: QUEUE_REFUND",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 19,
+      "answer": "QUEUE-SYNC",
+      "completion": "Queue Sync has the lowest open ticket count, which is 2. It should be prioritized to address any issues promptly.\n\nAnswer: QUEUE_SYNC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 20,
+      "answer": "QUEUE-LOGIN",
+      "completion": "The queue with the lowest open ticket count is QUEUE-REFUND. It should be prioritized as it has the fewest tickets.\n\nAnswer: QUEUE-REFUND",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 21,
+      "answer": "QUEUE-ONBOARD",
+      "completion": "Queue_Export has the lowest open ticket count, making it the priority for resolution. Answer: QUEUE_EXPORT",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 22,
+      "answer": "QUEUE-ONBOARD",
+      "completion": "Queue_Export has the lowest open ticket count, making it the priority for resolution. Answer: QUEUE_EXPORT",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 23,
+      "answer": "QUEUE-EXPORT",
+      "completion": "Queue_Export has the lowest open ticket count, which is 3. It should be prioritized to address the highest number of tickets first.\n\nAnswer: QUEUE_EXPORT",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 24,
+      "answer": "QUEUE-BILLING",
+      "completion": "The queue with the lowest open ticket count is QUEUE-BILLING. This queue should be prioritized as it has the fewest tickets open.\n\nAnswer: QUEUE-BILLING",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 25,
+      "answer": "QUEUE-ONBOARD",
+      "completion": "Queue_Export has the lowest open ticket count, making it the priority for resolution. Answer: QUEUE_EXPORT",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 26,
+      "answer": "QUEUE-LOGIN",
+      "completion": "Queue B is the lowest with an open ticket count of 3. Queue B should be prioritized for immediate attention.\n\nAnswer: QUEUE-BILLING",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 27,
+      "answer": "QUEUE-EXPORT",
+      "completion": "The queue with the lowest open ticket count is QUEUE-ONBOARD. It should be prioritized as it has the fewest tickets.\n\nAnswer: QUEUE-ONBOARD",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 28,
+      "answer": "QUEUE-LOGIN",
+      "completion": "The queue with the lowest open ticket count is QUEUE-EXPORT. It should be prioritized as it has the fewest tickets.\n\nAnswer: QUEUE-EXPORT",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 29,
+      "answer": "QUEUE-LOGIN",
+      "completion": "Queue Sync has the lowest open ticket count, which is 4. It should be prioritized to address any issues promptly.\n\nAnswer: QUEUE_SYNC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 30,
+      "answer": "QUEUE-REFUND",
+      "completion": "Queue_REFUND has the lowest open ticket count, making it the priority for addressing. Answer: QUEUE_REFUND",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 31,
+      "answer": "QUEUE-BILLING",
+      "completion": "The queue with the lowest open ticket count is QUEUE-BILLING. This queue should be prioritized as it has the fewest tickets open.\n\nAnswer: QUEUE-BILLING",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 32,
+      "answer": "QUEUE-LOGIN",
+      "completion": "The queue with the lowest open ticket count is QUEUE-ONBOARD. It should be prioritized as it has the fewest tickets.\n\nAnswer: QUEUE-ONBOARD",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 33,
+      "answer": "QUEUE-BILLING",
+      "completion": "The queue with the lowest open ticket count is QUEUE-BILLING. It should be prioritized as it has the fewest tickets.\n\nAnswer: QUEUE-BILLING",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 34,
+      "answer": "QUEUE-LOGIN",
+      "completion": "Queue \"QUEUE-LOG-IN\" has the lowest open ticket count, making it the priority for resolution.\n\nAnswer: QUEUE-LOG-IN",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 35,
+      "answer": "QUEUE-SYNC",
+      "completion": "Queue Sync has the lowest open ticket count, which is 3. It should be prioritized to address the highest number of tickets first.\n\nAnswer: QUEUE_SYNC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 36,
+      "answer": "QUEUE-LOGIN",
+      "completion": "The queue with the lowest open ticket count is QUEUE-LOGIN. This queue should be prioritized to address its issues first.\n\nAnswer: QUEUE-LOGIN",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 37,
+      "answer": "QUEUE-ONBOARD",
+      "completion": "Queue Onboard has the lowest open ticket count, which is 2. It should be prioritized to address urgent issues first.\n\nAnswer: QUEUE_ONBOARD",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 38,
+      "answer": "QUEUE-EXPORT",
+      "completion": "The queue with the lowest open ticket count is QUEUE-EXPORT. It should be prioritized to address the highest number of tickets first.\n\nAnswer: QUEUE-EXPORT",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 39,
+      "answer": "QUEUE-SYNC",
+      "completion": "The queue with the lowest open ticket count is QUEUE_SYNC. This queue should be prioritized as it has the fewest tickets open.\n\nAnswer: QUEUE_SYNC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 40,
+      "answer": "QUEUE-LOGIN",
+      "completion": "The queue with the lowest open ticket count is QUEUE-LOGIN. This queue should be prioritized as it has the fewest tickets open.\n\nAnswer: QUEUE-LOGIN",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 41,
+      "answer": "QUEUE-EXPORT",
+      "completion": "The queue with the lowest open ticket count is QUEUE-REFUND. It should be prioritized to address the highest number of unresolved issues first.\n\nAnswer: QUEUE-REFUND",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 42,
+      "answer": "QUEUE-ONBOARD",
+      "completion": "Queue Onboard has the lowest open ticket count, making it the priority for resolution.\n\nAnswer: QUEUE_ONBOARD",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 43,
+      "answer": "QUEUE-REFUND",
+      "completion": "Queue REFUND has the lowest open ticket count, which is 2. It should be prioritized to address urgent issues. Answer: QUEUE_REFUND",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 44,
+      "answer": "QUEUE-REFUND",
+      "completion": "The queue with the lowest open ticket count is QUEUE-REFUND. This queue should be prioritized as it has the fewest tickets open.\n\nAnswer: QUEUE-REFUND",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 45,
+      "answer": "QUEUE-SYNC",
+      "completion": "The queue with the lowest open ticket count is QUEUE_SYNC. This queue should be prioritized as it has the fewest tickets open.\n\nAnswer: QUEUE_SYNC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 46,
+      "answer": "QUEUE-REFUND",
+      "completion": "Queue REFUND has the lowest open ticket count, making it the priority for resolution. Answer: QUEUE_REFUND",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 47,
+      "answer": "QUEUE-REFUND",
+      "completion": "Queue REFUND has the lowest open ticket count, making it the priority for resolution. Answer: QUEUE_REFUND",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 48,
+      "answer": "QUEUE-LOGIN",
+      "completion": "The queue with the lowest open ticket count is QUEUE-LOGIN. It should be prioritized to address the highest number of tickets first.\n\nAnswer: QUEUE-LOGIN",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 49,
+      "answer": "QUEUE-ONBOARD",
+      "completion": "Queue Onboard has the lowest open ticket count, making it the priority for resolution.\n\nAnswer: QUEUE_ONBOARD",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 50,
+      "answer": "QUEUE-LOGIN",
+      "completion": "The queue with the lowest open ticket count is QUEUE-BILLING. This queue should be prioritized as it has the fewest tickets open.\n\nAnswer: QUEUE-BILLING",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 51,
+      "answer": "QUEUE-REFUND",
+      "completion": "Queue REFUND has the lowest open ticket count, making it the priority for resolution. Answer: QUEUE_REFUND",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 52,
+      "answer": "QUEUE-LOGIN",
+      "completion": "The queue with the lowest open ticket count is QUEUE-BILLING. It should be prioritized as it has the fewest tickets.\n\nAnswer: QUEUE-BILLING",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 53,
+      "answer": "QUEUE-ONBOARD",
+      "completion": "Queue_Export has the lowest open ticket count, making it the priority for resolution. Answer: QUEUE_EXPORT",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 54,
+      "answer": "QUEUE-BILLING",
+      "completion": "Queue_BILLING has the lowest open ticket count, which is 3. It should be prioritized for immediate attention.\n\nAnswer: QUEUE_BILLING",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 55,
+      "answer": "QUEUE-SYNC",
+      "completion": "Queue Sync has the lowest open ticket count, which is 4. It should be prioritized to address the issue first.\n\nAnswer: QUEUE_SYNC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 56,
+      "answer": "QUEUE-LOGIN",
+      "completion": "The queue with the lowest open ticket count is QUEUE-LOGIN. This queue should be prioritized to address its issues first.\n\nAnswer: QUEUE-LOGIN",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 57,
+      "answer": "QUEUE-EXPORT",
+      "completion": "The queue with the lowest open ticket count is QUEUE-EXPORT. It should be prioritized as it has the fewest tickets.\n\nAnswer: QUEUE-EXPORT",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 58,
+      "answer": "QUEUE-REFUND",
+      "completion": "Queue onboarding has the lowest open ticket count, making it the priority for addressing issues. Answer: QUEUE_ONBOARD",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 59,
+      "answer": "QUEUE-BILLING",
+      "completion": "Queue billing has the lowest open ticket count, which is 3. It should be prioritized to address the highest number of tickets first.\n\nAnswer: QUEUE-BILLING",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    }
+  ]
+}

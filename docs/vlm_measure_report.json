@@ -1,0 +1,21 @@
+{
+  "rubric_run": {
+    "base_heldout_rubric_score": 100.0,
+    "rubric_heldout_rubric_score": 100.0,
+    "rubric_score_delta": 0.0,
+    "base_heldout_first_attempt_success_pct": 76.67,
+    "rubric_heldout_first_attempt_success_pct": 75.0,
+    "verifier_accuracy_delta_points": -1.67,
+    "n_heldout": 120
+  },
+  "verified_run": {
+    "first_attempt_success_base_pct": 76.67,
+    "first_attempt_success_after_pct": 91.67,
+    "first_attempt_success_lift_points": 15.0,
+    "transfer_base_pct": 18.33,
+    "transfer_after_pct": 26.67,
+    "transfer_lift_points": 8.34,
+    "n_heldout": 120,
+    "n_transfer": 60
+  }
+}

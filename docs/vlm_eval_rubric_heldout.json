@@ -1,0 +1,1575 @@
+{
+  "split": "heldout_verifier",
+  "adapter": "runs/vlm_rubric/adapter",
+  "n": 120,
+  "mean_rubric_score": 100.0,
+  "first_attempt_success_pct": 75.0,
+  "criterion_satisfaction_pct": {
+    "has_answer_marker": 100.0,
+    "sentence_limit": 100.0,
+    "mentions_noun": 100.0,
+    "word_limit": 100.0
+  },
+  "items": [
+    {
+      "id": 0,
+      "answer": "WH-NORTH",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 1,
+      "answer": "WH-EAST",
+      "completion": "The warehouse with the lowest stock level is WH-EAST. Answer: WH-EAST",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 2,
+      "answer": "WH-PACIFIC",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 3,
+      "answer": "WH-SOUTH",
+      "completion": "Warehouse WH-SOUTH has the lowest stock level. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 4,
+      "answer": "WH-NORTH",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 5,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 6,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 7,
+      "answer": "WH-PACIFIC",
+      "completion": "The warehouse with the lowest stock level is WH-PACIFIC. Answer: WH-PACIFIC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 8,
+      "answer": "WH-CENTRAL",
+      "completion": "Warehouse CENTRAL has the lowest stock level. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 9,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 10,
+      "answer": "WH-PACIFIC",
+      "completion": "Warehouse WH-NORTH has the lowest stock level. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 11,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 12,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 13,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 14,
+      "answer": "WH-PACIFIC",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 15,
+      "answer": "WH-NORTH",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 16,
+      "answer": "WH-SOUTH",
+      "completion": "The warehouse with the lowest stock level is WH-SOUTH. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 17,
+      "answer": "WH-SOUTH",
+      "completion": "The warehouse with the lowest stock level is WH-SOUTH. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 18,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 19,
+      "answer": "WH-SOUTH",
+      "completion": "Warehouse WH-SOUTH has the lowest stock level. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 20,
+      "answer": "WH-CENTRAL",
+      "completion": "Warehouse WH-NORTH has the lowest stock level. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 21,
+      "answer": "WH-CENTRAL",
+      "completion": "Warehouse WH-CENTRAL has the lowest stock level. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 22,
+      "answer": "WH-PACIFIC",
+      "completion": "The warehouse with the lowest stock level is WH-PACIFIC. Answer: WH-PACIFIC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 23,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 24,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 25,
+      "answer": "WH-SOUTH",
+      "completion": "The warehouse with the lowest stock level is WH-SOUTH. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 26,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 27,
+      "answer": "WH-PACIFIC",
+      "completion": "The warehouse with the lowest stock level is WH-PACIFIC. Answer: WH-PACIFIC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 28,
+      "answer": "WH-PACIFIC",
+      "completion": "Warehouse WH-CENTRAL has the lowest stock level. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 29,
+      "answer": "WH-PACIFIC",
+      "completion": "Warehouse WH-CENTRAL has the lowest stock level. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 30,
+      "answer": "WH-EAST",
+      "completion": "The warehouse with the lowest stock level is WH-EAST. Answer: WH-EAST",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 31,
+      "answer": "WH-NORTH",
+      "completion": "Warehouse WH-NORTH has the lowest stock level. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 32,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 33,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 34,
+      "answer": "WH-CENTRAL",
+      "completion": "Warehouse WH-CENTRAL has the lowest stock level. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 35,
+      "answer": "WH-NORTH",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 36,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 37,
+      "answer": "WH-SOUTH",
+      "completion": "Warehouse WH-SOUTH has the lowest stock level. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 38,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 39,
+      "answer": "WH-PACIFIC",
+      "completion": "Warehouse WH-CENTRAL has the lowest stock level. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 40,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 41,
+      "answer": "WH-SOUTH",
+      "completion": "The warehouse with the lowest stock level is WH-SOUTH. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 42,
+      "answer": "WH-NORTH",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 43,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 44,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 45,
+      "answer": "WH-SOUTH",
+      "completion": "Warehouse WH-SOUTH has the lowest stock level. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 46,
+      "answer": "WH-SOUTH",
+      "completion": "The warehouse with the lowest stock level is WH-SOUTH. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 47,
+      "answer": "WH-NORTH",
+      "completion": "Warehouse NORTH has the lowest stock level. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 48,
+      "answer": "WH-EAST",
+      "completion": "The warehouse with the lowest stock level is WH-EAST. Answer: WH-EAST",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 49,
+      "answer": "WH-SOUTH",
+      "completion": "The warehouse with the lowest stock level is WH-SOUTH. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 50,
+      "answer": "WH-EAST",
+      "completion": "The warehouse with the lowest stock level is WH-EAST. Answer: WH-EAST",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 51,
+      "answer": "WH-NORTH",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 52,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-SOUTH. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 53,
+      "answer": "WH-EAST",
+      "completion": "The warehouse with the lowest stock level is WH-EAST. Answer: WH-EAST",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 54,
+      "answer": "WH-NORTH",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 55,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 56,
+      "answer": "WH-CENTRAL",
+      "completion": "Warehouse WH-CENTRAL has the lowest stock level. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 57,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 58,
+      "answer": "WH-PACIFIC",
+      "completion": "The warehouse with the lowest stock level is WH-PACIFIC. Answer: WH-PACIFIC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 59,
+      "answer": "WH-NORTH",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 60,
+      "answer": "WH-SOUTH",
+      "completion": "Warehouse WH-SOUTH has the lowest stock level. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 61,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-SOUTH. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 62,
+      "answer": "WH-NORTH",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 63,
+      "answer": "WH-SOUTH",
+      "completion": "Warehouse WH-SOUTH has the lowest stock level. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 64,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 65,
+      "answer": "WH-NORTH",
+      "completion": "Warehouse WH-NORTH has the lowest stock level. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 66,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 67,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 68,
+      "answer": "WH-PACIFIC",
+      "completion": "The warehouse with the lowest stock level is WH-PACIFIC. Answer: WH-PACIFIC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 69,
+      "answer": "WH-PACIFIC",
+      "completion": "The warehouse with the lowest stock level is WH-PACIFIC. Answer: WH-PACIFIC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 70,
+      "answer": "WH-NORTH",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 71,
+      "answer": "WH-EAST",
+      "completion": "The warehouse with the lowest stock level is WH-EAST. Answer: WH-EAST",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 72,
+      "answer": "WH-SOUTH",
+      "completion": "Warehouse WH-SOUTH has the lowest stock level. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 73,
+      "answer": "WH-EAST",
+      "completion": "The warehouse with the lowest stock level is WH-EAST. Answer: WH-EAST",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 74,
+      "answer": "WH-EAST",
+      "completion": "The warehouse with the lowest stock level is WH-EAST. Answer: WH-EAST",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 75,
+      "answer": "WH-PACIFIC",
+      "completion": "The warehouse with the lowest stock level is WH-PACIFIC. Answer: WH-PACIFIC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 76,
+      "answer": "WH-SOUTH",
+      "completion": "The warehouse with the lowest stock level is WH-SOUTH. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 77,
+      "answer": "WH-NORTH",
+      "completion": "Warehouse NORTH has the lowest stock level. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 78,
+      "answer": "WH-NORTH",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 79,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 80,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 81,
+      "answer": "WH-NORTH",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 82,
+      "answer": "WH-CENTRAL",
+      "completion": "Warehouse WH-CENTRAL has the lowest stock level. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 83,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 84,
+      "answer": "WH-SOUTH",
+      "completion": "Warehouse WH-SOUTH has the lowest stock level. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 85,
+      "answer": "WH-EAST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 86,
+      "answer": "WH-CENTRAL",
+      "completion": "Warehouse WH-CENTRAL has the lowest stock level. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 87,
+      "answer": "WH-EAST",
+      "completion": "The warehouse with the lowest stock level is WH-EAST. Answer: WH-EAST",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 88,
+      "answer": "WH-NORTH",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 89,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 90,
+      "answer": "WH-CENTRAL",
+      "completion": "Warehouse WH-CENTRAL has the lowest stock level. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 91,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 92,
+      "answer": "WH-SOUTH",
+      "completion": "The warehouse with the lowest stock level is WH-SOUTH. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 93,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 94,
+      "answer": "WH-EAST",
+      "completion": "The warehouse with the lowest stock level is WH-EAST. Answer: WH-EAST",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 95,
+      "answer": "WH-EAST",
+      "completion": "The warehouse with the lowest stock level is WH-EAST. Answer: WH-EAST",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 96,
+      "answer": "WH-NORTH",
+      "completion": "Warehouse NORTH has the lowest stock level. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 97,
+      "answer": "WH-SOUTH",
+      "completion": "The warehouse with the lowest stock level is WH-SOUTH. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 98,
+      "answer": "WH-SOUTH",
+      "completion": "Warehouse WH-SOUTH has the lowest stock level. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 99,
+      "answer": "WH-PACIFIC",
+      "completion": "Warehouse WH-NORTH has the lowest stock level, which is 2. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 100,
+      "answer": "WH-PACIFIC",
+      "completion": "The warehouse with the lowest stock level is WH-PACIFIC. Answer: WH-PACIFIC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 101,
+      "answer": "WH-SOUTH",
+      "completion": "The warehouse with the lowest stock level is WH-SOUTH. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 102,
+      "answer": "WH-EAST",
+      "completion": "The warehouse with the lowest stock level is WH-EAST. Answer: WH-EAST",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 103,
+      "answer": "WH-SOUTH",
+      "completion": "Warehouse WH-SOUTH has the lowest stock level. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 104,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 105,
+      "answer": "WH-NORTH",
+      "completion": "Warehouse WH-NORTH has the lowest stock level. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 106,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 107,
+      "answer": "WH-EAST",
+      "completion": "The warehouse with the lowest stock level is WH-EAST. Answer: WH-EAST",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 108,
+      "answer": "WH-SOUTH",
+      "completion": "Warehouse WH-SOUTH has the lowest stock level. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 109,
+      "answer": "WH-SOUTH",
+      "completion": "The warehouse with the lowest stock level is WH-SOUTH. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 110,
+      "answer": "WH-PACIFIC",
+      "completion": "The warehouse with the lowest stock level is WH-PACIFIC. Answer: WH-PACIFIC",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 111,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 112,
+      "answer": "WH-SOUTH",
+      "completion": "Warehouse WH-SOUTH has the lowest stock level. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 113,
+      "answer": "WH-CENTRAL",
+      "completion": "Warehouse WH-CENTRAL has the lowest stock level. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 114,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 115,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-WEST. Answer: WH-WEST",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 116,
+      "answer": "WH-CENTRAL",
+      "completion": "The warehouse with the lowest stock level is WH-CENTRAL. Answer: WH-CENTRAL",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 117,
+      "answer": "WH-WEST",
+      "completion": "The warehouse with the lowest stock level is WH-NORTH. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": false
+    },
+    {
+      "id": 118,
+      "answer": "WH-NORTH",
+      "completion": "Warehouse WH-NORTH has the lowest stock level. Answer: WH-NORTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    },
+    {
+      "id": 119,
+      "answer": "WH-SOUTH",
+      "completion": "Warehouse WH-SOUTH has the lowest stock level. Answer: WH-SOUTH",
+      "rubric_score": 100.0,
+      "satisfied": {
+        "has_answer_marker": true,
+        "sentence_limit": true,
+        "mentions_noun": true,
+        "word_limit": true
+      },
+      "verifier_correct": true
+    }
+  ]
+}

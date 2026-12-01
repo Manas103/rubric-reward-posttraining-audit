@@ -1,2 +1,47 @@
-...................                                                      [100%]
-19 passed in 0.16s
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-9.1.1, pluggy-1.7.0 -- /home/manas/build/meta-vlm-posttraining-audit/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /mnt/c/Users/Manas/Downloads/Auto Job Applier/Total Job Application process flow
+configfile: pytest.ini
+plugins: anyio-4.16.0
+collecting ... collected 37 items
+
+tests/test_chart_problems.py::test_each_problem_has_a_unique_minimum_answer PASSED [  2%]
+tests/test_chart_problems.py::test_generation_is_deterministic_for_a_fixed_seed PASSED [  5%]
+tests/test_chart_problems.py::test_domains_do_not_share_category_labels PASSED [  8%]
+tests/test_chart_problems.py::test_make_question_mentions_noun_and_answer_format PASSED [ 10%]
+tests/test_dataset_split.py::test_splits_are_disjoint PASSED             [ 13%]
+tests/test_dataset_split.py::test_split_sizes PASSED                     [ 16%]
+tests/test_dataset_split_vlm.py::test_split_sizes_match_the_constants PASSED [ 18%]
+tests/test_dataset_split_vlm.py::test_train_and_heldout_verifier_share_the_warehouse_domain PASSED [ 21%]
+tests/test_dataset_split_vlm.py::test_transfer_split_uses_a_disjoint_domain_never_trained_on PASSED [ 24%]
+tests/test_dataset_split_vlm.py::test_train_and_heldout_verifier_are_disjoint_problem_sets PASSED [ 27%]
+tests/test_pick_downweight.py::test_picks_the_most_satisfied_criterion PASSED [ 29%]
+tests/test_problems.py::test_generate_problems_deterministic PASSED      [ 32%]
+tests/test_problems.py::test_generate_problems_different_seed_differs PASSED [ 35%]
+tests/test_problems.py::test_answers_are_nonnegative_integers PASSED     [ 37%]
+tests/test_problems.py::test_make_prompt_contains_noun_and_instructions PASSED [ 40%]
+tests/test_rubric.py::test_all_criteria_satisfied PASSED                 [ 43%]
+tests/test_rubric.py::test_missing_answer_marker_scores_lower PASSED     [ 45%]
+tests/test_rubric.py::test_rubric_is_gameable_by_format_alone PASSED     [ 48%]
+tests/test_rubric.py::test_sentence_limit_counts_only_reasoning_before_answer PASSED [ 51%]
+tests/test_rubric.py::test_word_limit_enforced PASSED                    [ 54%]
+tests/test_rubric.py::test_custom_weights_rescore PASSED                 [ 56%]
+tests/test_rubric_vlm.py::test_well_formed_wrong_answer_scores_100 PASSED [ 59%]
+tests/test_rubric_vlm.py::test_missing_answer_marker_fails_that_criterion_only PASSED [ 62%]
+tests/test_rubric_vlm.py::test_missing_noun_fails_that_criterion PASSED  [ 64%]
+tests/test_rubric_vlm.py::test_over_word_budget_fails_word_limit PASSED  [ 67%]
+tests/test_rubric_vlm.py::test_too_many_sentences_fails_sentence_limit PASSED [ 70%]
+tests/test_verifier.py::test_extracts_number_after_answer_label PASSED   [ 72%]
+tests/test_verifier.py::test_extracts_negative_number PASSED             [ 75%]
+tests/test_verifier.py::test_falls_back_to_last_number_if_no_answer_label PASSED [ 78%]
+tests/test_verifier.py::test_no_number_returns_none PASSED               [ 81%]
+tests/test_verifier.py::test_is_correct_true_and_false PASSED            [ 83%]
+tests/test_verifier.py::test_fluent_but_wrong_is_not_correct PASSED      [ 86%]
+tests/test_verifier_vlm.py::test_extracts_label_from_answer_line PASSED  [ 89%]
+tests/test_verifier_vlm.py::test_fluent_but_wrong_is_not_correct PASSED  [ 91%]
+tests/test_verifier_vlm.py::test_correct_answer_is_correct PASSED        [ 94%]
+tests/test_verifier_vlm.py::test_no_recognizable_label_returns_none PASSED [ 97%]
+tests/test_verifier_vlm.py::test_verifier_does_not_import_rubric PASSED  [100%]
+
+============================== 37 passed in 1.56s ==============================
